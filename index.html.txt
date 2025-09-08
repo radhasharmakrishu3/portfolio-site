@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Designer Bharat 03 | Graphic Designer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="main-nav">
+        <ul>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1>Designer Bharat 03</h1>
+            <p class="tagline">Graphic Designer & Visual Artist</p>
+        </div>
+    </header>
+
+    <section id="work" class="work-section">
+        <div class="container">
+            <h2>Featured Work</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="https://via.placeholder.com/600x450.png?text=Branding+Project" alt="Branding Project">
+                    <div class="overlay">Branding Project</div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://via.placeholder.com/600x450.png?text=UI%2FUX+Design" alt="UI/UX Design">
+                    <div class="overlay">UI/UX Design</div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://via.placeholder.com/600x450.png?text=Illustration+Series" alt="Illustration Series">
+                    <div class="overlay">Illustration Series</div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://via.placeholder.com/600x450.png?text=Packaging+Design" alt="Packaging Design">
+                    <div class="overlay">Packaging Design</div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://via.placeholder.com/600x450.png?text=Poster+Design" alt="Poster Design">
+                    <div class="overlay">Poster Design</div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://via.placeholder.com/600x450.png?text=Motion+Graphics" alt="Motion Graphics">
+                    <div class="overlay">Motion Graphics</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2>Services</h2>
+            <div class="services-grid">
+                <div class="service-item">
+                    <h3>Branding</h3>
+                    <p>Creating comprehensive brand packages, including brand strategy, voice, and visual identity to build a strong brand presence.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Logo Design</h3>
+                    <p>Crafting unique and memorable logos that capture the essence of a brand and make a lasting impression.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Social Media Marketing</h3>
+                    <p>Designing engaging graphics and visuals for social media platforms to increase brand awareness and audience engagement.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Festival Post Design</h3>
+                    <p>Creating vibrant and culturally relevant designs for festivals and holidays to help businesses connect with their audience.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Web Design</h3>
+                    <p>Designing user-friendly and aesthetically pleasing website layouts and user interfaces that enhance the user experience.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Print & Packaging</h3>
+                    <p>Developing designs for physical products such as business cards, brochures, flyers, and custom product packaging.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Illustration</h3>
+                    <p>Crafting custom illustrations for a variety of needs, including editorial, digital, and promotional materials.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>About</h2>
+            <p>I am a passionate graphic designer who loves to create meaningful and impactful visual experiences. With a focus on clean aesthetics and strong typography, I help brands tell their story in a unique and memorable way. My skills include brand identity, digital illustration, and web design. I'm always eager to take on new challenges and collaborate with creative minds.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contact</h2>
+            <p>Let's create something great together! Feel free to reach out to me via email or connect on social media.</p>
+            <div class="contact-info">
+                <a href="mailto:your.email@example.com">your.email@example.com</a>
+                <a href="#">Behance</a>
+                <a href="#">Dribbble</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Designer Bharat 03. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
